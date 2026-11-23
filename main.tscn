@@ -32,6 +32,7 @@ script = ExtResource("1_ig7tw")
 [node name="Robot" type="Node2D" parent="HBoxContainer/Maze area/Maze" unique_id=1610004616]
 scale = Vector2(0.3, 0.3)
 script = ExtResource("2_h2yge")
+speed = 350.0
 
 [node name="Sprite2D" type="Sprite2D" parent="HBoxContainer/Maze area/Maze/Robot" unique_id=681079310]
 texture = ExtResource("3_1bvp3")
