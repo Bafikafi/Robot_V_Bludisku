@@ -11,7 +11,8 @@ var forward_vector: Vector2i = Vector2i(0, -1)
 @export var speed:float = 200
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	var cell: Vector2i = start_cell
+	cell= start_cell
+	print(cell)
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -22,10 +23,9 @@ func _process(delta: float) -> void:
 		flag.disable()
 
 func _move_forward() -> void:
-	
+	print(cell)
 	var maze:Maze = get_parent()
 	var new_cell = cell + forward_vector
-	print(cell, new_cell)
 	if (maze.has_wall(cell, new_cell) or maze.has_wall(new_cell, cell)):
 			return
 	target_position += Vector2(forward_vector) * CELL_SIZE
@@ -39,13 +39,13 @@ func _rotate(angle: float) -> void:
 
 func restart() -> void:
 	cell = start_cell
-	change_pos()
+	_change_pos()
 
 func _on_maze_area_resized() -> void:
 	CELL_SIZE = get_parent().CELLSIZE
-	change_pos()
+	_change_pos()
 	
-func change_pos() -> void:
+func _change_pos() -> void:
 	position = CELL_SIZE * cell
 	position.x += CELL_SIZE / 2
 	position.y += CELL_SIZE / 2

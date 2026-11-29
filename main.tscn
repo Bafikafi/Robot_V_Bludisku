@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://bme8dsra7j3jk" path="res://Scripts/Robot.gd" id="2_h2yge"]
 [ext_resource type="Texture2D" uid="uid://dglbsoykidrme" path="res://icon.svg" id="3_1bvp3"]
 [ext_resource type="Script" uid="uid://c6a3xkgobihg3" path="res://flag.gd" id="5_lquwl"]
+[ext_resource type="Script" uid="uid://cui2yn7uee2d8" path="res://performed_instructions.gd" id="6_7mycd"]
 
 [sub_resource type="Resource" id="Resource_h2yge"]
 script = ExtResource("2_1bvp3")
@@ -158,6 +159,7 @@ text = "Performed Instructions"
 [node name="Performed Instructions" type="TextEdit" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1536931588]
 custom_minimum_size = Vector2(200, 220)
 layout_mode = 2
+script = ExtResource("6_7mycd")
 
 [node name="VBoxContainer2" type="VBoxContainer" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer" unique_id=922669131]
 layout_mode = 2
@@ -190,5 +192,8 @@ text = "Restart"
 [connection signal="resized" from="HBoxContainer/Maze area" to="HBoxContainer/Maze area/Maze" method="_on_maze_resized"]
 [connection signal="resized" from="HBoxContainer/Maze area" to="HBoxContainer/Maze area/Maze/Robot" method="_on_maze_area_resized"]
 [connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer/Forward" to="HBoxContainer/Maze area/Maze/Robot" method="_move_forward"]
+[connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer/Forward" to="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer/Performed Instructions" method="_on_forward_pressed"]
+[connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2/Left" to="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer/Performed Instructions" method="_on_left_pressed"]
 [connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2/Left" to="HBoxContainer/Maze area/Maze/Robot" method="_rotate" binds= [-90.0]]
+[connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2/Right" to="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer/Performed Instructions" method="_on_right_pressed"]
 [connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2/Right" to="HBoxContainer/Maze area/Maze/Robot" method="_rotate" binds= [90.0]]

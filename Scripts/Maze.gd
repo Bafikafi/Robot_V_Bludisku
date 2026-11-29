@@ -29,7 +29,6 @@ func _ready() -> void:
 
 
 func has_wall(a: Vector2i, b: Vector2i) -> bool:
-	print(a, b)
 	for wall in walls:
 		if (wall.from_cell == a and wall.to_cell == b) \
 		or (wall.from_cell == b and wall.to_cell == a):
