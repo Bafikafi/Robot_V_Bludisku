@@ -1,4 +1,5 @@
 extends Node2D
+class_name Robot
 
 
 @export var start_cell:Vector2i = Vector2i(3, 3)
@@ -12,7 +13,6 @@ var forward_vector: Vector2i = Vector2i(0, -1)
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	cell= start_cell
-	print(cell)
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -23,7 +23,6 @@ func _process(delta: float) -> void:
 		flag.disable()
 
 func _move_forward() -> void:
-	print(cell)
 	var maze:Maze = get_parent()
 	var new_cell = cell + forward_vector
 	if (maze.has_wall(cell, new_cell) or maze.has_wall(new_cell, cell)):
@@ -44,7 +43,18 @@ func restart() -> void:
 func _on_maze_area_resized() -> void:
 	CELL_SIZE = get_parent().CELLSIZE
 	_change_pos()
-	
+
+
+func execute_command(command: String) -> void:
+	match command:
+		"dopredu":
+			_move_forward()
+		"dolava":
+			_rotate(-90)
+		"doprava":
+			_rotate(90)
+
+
 func _change_pos() -> void:
 	position = CELL_SIZE * cell
 	position.x += CELL_SIZE / 2

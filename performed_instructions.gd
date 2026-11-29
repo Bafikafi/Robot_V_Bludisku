@@ -16,8 +16,8 @@ func _on_forward_pressed() -> void:
 
 
 func _on_left_pressed() -> void:
-	text += "vlavo\n"
+	text += "dolava\n"
 
 
 func _on_right_pressed() -> void:
-	text += "vpravo\n"
+	text += "doprava\n"

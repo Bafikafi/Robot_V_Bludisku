@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://dglbsoykidrme" path="res://icon.svg" id="3_1bvp3"]
 [ext_resource type="Script" uid="uid://c6a3xkgobihg3" path="res://flag.gd" id="5_lquwl"]
 [ext_resource type="Script" uid="uid://cui2yn7uee2d8" path="res://performed_instructions.gd" id="6_7mycd"]
+[ext_resource type="Script" uid="uid://cd8xr1722grmb" path="res://make_instructions.gd" id="7_272bh"]
 
 [sub_resource type="Resource" id="Resource_h2yge"]
 script = ExtResource("2_1bvp3")
@@ -168,9 +169,11 @@ layout_mode = 2
 layout_mode = 2
 text = "Code it yourself!"
 
-[node name="Make Instructions" type="TextEdit" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer2" unique_id=2049204245]
+[node name="Make Instructions" type="TextEdit" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer2" unique_id=2049204245 node_paths=PackedStringArray("robot")]
 custom_minimum_size = Vector2(200, 220)
 layout_mode = 2
+script = ExtResource("7_272bh")
+robot = NodePath("../../../../../Maze area/Maze/Robot")
 
 [node name="HBoxContainer3" type="HBoxContainer" parent="HBoxContainer/Control area/VBoxContainer" unique_id=1628476604]
 layout_mode = 2
@@ -179,12 +182,12 @@ alignment = 1
 [node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer3" unique_id=1197631264]
 layout_mode = 2
 
-[node name="Button2" type="Button" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer3/VBoxContainer" unique_id=868605551]
+[node name="Perform" type="Button" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer3/VBoxContainer" unique_id=868605551]
 custom_minimum_size = Vector2(100, 50)
 layout_mode = 2
 text = "Perform"
 
-[node name="Button" type="Button" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer3/VBoxContainer" unique_id=565232165]
+[node name="Restart" type="Button" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer3/VBoxContainer" unique_id=565232165]
 custom_minimum_size = Vector2(100, 50)
 layout_mode = 2
 text = "Restart"
@@ -197,3 +200,5 @@ text = "Restart"
 [connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2/Left" to="HBoxContainer/Maze area/Maze/Robot" method="_rotate" binds= [-90.0]]
 [connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2/Right" to="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer/Performed Instructions" method="_on_right_pressed"]
 [connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2/Right" to="HBoxContainer/Maze area/Maze/Robot" method="_rotate" binds= [90.0]]
+[connection signal="execute_command" from="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer2/Make Instructions" to="HBoxContainer/Maze area/Maze/Robot" method="execute_command"]
+[connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/HBoxContainer3/VBoxContainer/Perform" to="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer2/Make Instructions" method="_on_perform_pressed"]
