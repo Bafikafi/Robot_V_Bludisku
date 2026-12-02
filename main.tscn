@@ -3,10 +3,12 @@
 [ext_resource type="Script" uid="uid://bplkg6wqfe3eh" path="res://Scripts/Maze.gd" id="1_ig7tw"]
 [ext_resource type="Script" uid="uid://c68vg4sg7uir8" path="res://Scripts/Wall.gd" id="2_1bvp3"]
 [ext_resource type="Script" uid="uid://bme8dsra7j3jk" path="res://Scripts/Robot.gd" id="2_h2yge"]
-[ext_resource type="Texture2D" uid="uid://dglbsoykidrme" path="res://icon.svg" id="3_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://bm4k3yo0m5uci" path="res://robot.png" id="4_kek77"]
 [ext_resource type="Script" uid="uid://c6a3xkgobihg3" path="res://flag.gd" id="5_lquwl"]
+[ext_resource type="Texture2D" uid="uid://c2ylca76ucigd" path="res://flag.png" id="6_4c57u"]
 [ext_resource type="Script" uid="uid://cui2yn7uee2d8" path="res://performed_instructions.gd" id="6_7mycd"]
 [ext_resource type="Script" uid="uid://cd8xr1722grmb" path="res://make_instructions.gd" id="7_272bh"]
+[ext_resource type="Script" uid="uid://cgqlg6xvu8hdi" path="res://Victory_screen.gd" id="8_5vw27"]
 
 [sub_resource type="Resource" id="Resource_h2yge"]
 script = ExtResource("2_1bvp3")
@@ -65,6 +67,104 @@ metadata/_custom_type_script = "uid://c68vg4sg7uir8"
 script = ExtResource("2_1bvp3")
 metadata/_custom_type_script = "uid://c68vg4sg7uir8"
 
+[sub_resource type="Resource" id="Resource_4qkxx"]
+script = ExtResource("2_1bvp3")
+from_cell = Vector2i(0, 4)
+to_cell = Vector2i(1, 4)
+metadata/_custom_type_script = "uid://c68vg4sg7uir8"
+
+[sub_resource type="Resource" id="Resource_rs2bk"]
+script = ExtResource("2_1bvp3")
+from_cell = Vector2i(1, 4)
+to_cell = Vector2i(1, 5)
+metadata/_custom_type_script = "uid://c68vg4sg7uir8"
+
+[sub_resource type="Resource" id="Resource_r7qqw"]
+script = ExtResource("2_1bvp3")
+from_cell = Vector2i(2, 4)
+to_cell = Vector2i(2, 5)
+metadata/_custom_type_script = "uid://c68vg4sg7uir8"
+
+[sub_resource type="Resource" id="Resource_i3c71"]
+script = ExtResource("2_1bvp3")
+from_cell = Vector2i(3, 4)
+to_cell = Vector2i(3, 5)
+metadata/_custom_type_script = "uid://c68vg4sg7uir8"
+
+[sub_resource type="Resource" id="Resource_lpu6w"]
+script = ExtResource("2_1bvp3")
+from_cell = Vector2i(3, 5)
+to_cell = Vector2i(4, 5)
+metadata/_custom_type_script = "uid://c68vg4sg7uir8"
+
+[sub_resource type="Resource" id="Resource_ycdy4"]
+script = ExtResource("2_1bvp3")
+from_cell = Vector2i(2, 4)
+to_cell = Vector2i(3, 4)
+metadata/_custom_type_script = "uid://c68vg4sg7uir8"
+
+[sub_resource type="Resource" id="Resource_w48qg"]
+script = ExtResource("2_1bvp3")
+from_cell = Vector2i(3, 3)
+to_cell = Vector2i(4, 3)
+metadata/_custom_type_script = "uid://c68vg4sg7uir8"
+
+[sub_resource type="Resource" id="Resource_vivmo"]
+script = ExtResource("2_1bvp3")
+from_cell = Vector2i(3, 2)
+to_cell = Vector2i(4, 2)
+metadata/_custom_type_script = "uid://c68vg4sg7uir8"
+
+[sub_resource type="Resource" id="Resource_2cqfq"]
+script = ExtResource("2_1bvp3")
+from_cell = Vector2i(4, 0)
+to_cell = Vector2i(4, 1)
+metadata/_custom_type_script = "uid://c68vg4sg7uir8"
+
+[sub_resource type="Resource" id="Resource_yaehf"]
+script = ExtResource("2_1bvp3")
+from_cell = Vector2i(4, 1)
+to_cell = Vector2i(5, 1)
+metadata/_custom_type_script = "uid://c68vg4sg7uir8"
+
+[sub_resource type="Resource" id="Resource_074og"]
+script = ExtResource("2_1bvp3")
+from_cell = Vector2i(5, 1)
+to_cell = Vector2i(5, 2)
+metadata/_custom_type_script = "uid://c68vg4sg7uir8"
+
+[sub_resource type="Resource" id="Resource_cegan"]
+script = ExtResource("2_1bvp3")
+from_cell = Vector2i(4, 2)
+to_cell = Vector2i(4, 3)
+metadata/_custom_type_script = "uid://c68vg4sg7uir8"
+
+[sub_resource type="Resource" id="Resource_82xsv"]
+script = ExtResource("2_1bvp3")
+from_cell = Vector2i(4, 3)
+to_cell = Vector2i(5, 3)
+metadata/_custom_type_script = "uid://c68vg4sg7uir8"
+
+[sub_resource type="Resource" id="Resource_getpj"]
+script = ExtResource("2_1bvp3")
+from_cell = Vector2i(5, 3)
+to_cell = Vector2i(5, 4)
+metadata/_custom_type_script = "uid://c68vg4sg7uir8"
+
+[sub_resource type="Resource" id="Resource_ryguw"]
+script = ExtResource("2_1bvp3")
+from_cell = Vector2i(4, 4)
+to_cell = Vector2i(5, 4)
+metadata/_custom_type_script = "uid://c68vg4sg7uir8"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kw0ma"]
+bg_color = Color(0.43925032, 0.6697554, 0.40383905, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+corner_detail = 20
+
 [node name="Main" type="Control" unique_id=647828642]
 layout_mode = 3
 anchors_preset = 15
@@ -73,8 +173,9 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1477465428]
-layout_mode = 1
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=558977352]
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer" unique_id=1477465428]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -82,123 +183,175 @@ grow_horizontal = 2
 grow_vertical = 2
 alignment = 1
 
-[node name="Maze area" type="PanelContainer" parent="HBoxContainer" unique_id=652316242]
+[node name="Maze area" type="PanelContainer" parent="CanvasLayer/HBoxContainer" unique_id=652316242]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.92
 
-[node name="Maze" type="Node2D" parent="HBoxContainer/Maze area" unique_id=803727664]
+[node name="Maze" type="Node2D" parent="CanvasLayer/HBoxContainer/Maze area" unique_id=803727664]
 script = ExtResource("1_ig7tw")
 grid_width = 6
 grid_height = 6
 CELLSIZE = 108
-walls = Array[ExtResource("2_1bvp3")]([SubResource("Resource_h2yge"), SubResource("Resource_1bvp3"), SubResource("Resource_lquwl"), SubResource("Resource_7mycd"), SubResource("Resource_272bh"), SubResource("Resource_5vw27"), SubResource("Resource_kek77"), SubResource("Resource_4c57u"), SubResource("Resource_efxa6"), SubResource("Resource_dg77c")])
+walls = Array[ExtResource("2_1bvp3")]([SubResource("Resource_h2yge"), SubResource("Resource_1bvp3"), SubResource("Resource_lquwl"), SubResource("Resource_7mycd"), SubResource("Resource_272bh"), SubResource("Resource_5vw27"), SubResource("Resource_kek77"), SubResource("Resource_4c57u"), SubResource("Resource_efxa6"), SubResource("Resource_dg77c"), SubResource("Resource_4qkxx"), SubResource("Resource_rs2bk"), SubResource("Resource_r7qqw"), SubResource("Resource_i3c71"), SubResource("Resource_lpu6w"), SubResource("Resource_ycdy4"), SubResource("Resource_w48qg"), SubResource("Resource_vivmo"), SubResource("Resource_2cqfq"), SubResource("Resource_yaehf"), SubResource("Resource_074og"), SubResource("Resource_cegan"), SubResource("Resource_82xsv"), SubResource("Resource_getpj"), SubResource("Resource_ryguw")])
 
-[node name="Robot" type="Node2D" parent="HBoxContainer/Maze area/Maze" unique_id=1610004616 node_paths=PackedStringArray("flag")]
+[node name="Robot" type="Node2D" parent="CanvasLayer/HBoxContainer/Maze area/Maze" unique_id=1610004616 node_paths=PackedStringArray("flag")]
 scale = Vector2(0.3, 0.3)
 script = ExtResource("2_h2yge")
+start_cell = Vector2i(0, 0)
 flag = NodePath("../Flag")
 speed = 350.0
 
-[node name="Sprite2D" type="Sprite2D" parent="HBoxContainer/Maze area/Maze/Robot" unique_id=681079310]
-texture = ExtResource("3_1bvp3")
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/HBoxContainer/Maze area/Maze/Robot" unique_id=681079310]
+texture = ExtResource("4_kek77")
 
-[node name="Flag" type="Node2D" parent="HBoxContainer/Maze area/Maze" unique_id=1831994882]
+[node name="Flag" type="Node2D" parent="CanvasLayer/HBoxContainer/Maze area/Maze" unique_id=1831994882]
+scale = Vector2(1.43, 1.43)
 script = ExtResource("5_lquwl")
+cell = Vector2i(5, 3)
 
-[node name="Sprite2D" type="Sprite2D" parent="HBoxContainer/Maze area/Maze/Flag" unique_id=381052465]
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/HBoxContainer/Maze area/Maze/Flag" unique_id=381052465]
 scale = Vector2(0.1875, 0.1875)
-texture = ExtResource("3_1bvp3")
+texture = ExtResource("6_4c57u")
 
-[node name="Control area" type="PanelContainer" parent="HBoxContainer" unique_id=963292370]
+[node name="Control area" type="PanelContainer" parent="CanvasLayer/HBoxContainer" unique_id=963292370]
 layout_mode = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Control area" unique_id=1749301111]
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/HBoxContainer/Control area" unique_id=1749301111]
 layout_mode = 2
+offset_transform_position = Vector2(0, 25)
+theme_override_constants/separation = 20
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Control area/VBoxContainer" unique_id=353616152]
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer" unique_id=353616152]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/Control area/VBoxContainer/VBoxContainer" unique_id=435564573]
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer/VBoxContainer" unique_id=435564573]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
+theme_override_constants/separation = 4
 alignment = 1
 
-[node name="Forward" type="Button" parent="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer" unique_id=1577451418]
+[node name="Forward" type="Button" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer" unique_id=1577451418]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
+offset_transform_enabled = true
 action_mode = 0
-text = "Forward"
+text = "Dopredu
+"
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="HBoxContainer/Control area/VBoxContainer/VBoxContainer" unique_id=310558845]
+[node name="HBoxContainer2" type="HBoxContainer" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer/VBoxContainer" unique_id=310558845]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 alignment = 1
 
-[node name="Left" type="Button" parent="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2" unique_id=1072193677]
+[node name="Left" type="Button" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2" unique_id=1072193677]
 custom_minimum_size = Vector2(100, 50)
 layout_mode = 2
-text = "Left"
+text = "Dolava
+"
 
-[node name="Right" type="Button" parent="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2" unique_id=2101217065]
+[node name="Right" type="Button" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2" unique_id=2101217065]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
-text = "Right"
+text = "Doprava"
 
-[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/Control area/VBoxContainer" unique_id=460408646]
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer" unique_id=460408646]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer" unique_id=944577443]
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer" unique_id=944577443]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=655109967]
+[node name="Label" type="Label" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=655109967]
 layout_mode = 2
-text = "Performed Instructions"
+text = "Vykonané inštrukcie"
 
-[node name="Performed Instructions" type="TextEdit" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1536931588]
+[node name="Performed Instructions" type="TextEdit" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1536931588]
 custom_minimum_size = Vector2(200, 220)
 layout_mode = 2
 script = ExtResource("6_7mycd")
 
-[node name="VBoxContainer2" type="VBoxContainer" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer" unique_id=922669131]
+[node name="VBoxContainer2" type="VBoxContainer" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer" unique_id=922669131]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer2" unique_id=370755294]
+[node name="Label" type="Label" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer2" unique_id=370755294]
 layout_mode = 2
-text = "Code it yourself!"
+text = "Naprogramuj robota!"
 
-[node name="Make Instructions" type="TextEdit" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer2" unique_id=2049204245 node_paths=PackedStringArray("robot")]
+[node name="Make Instructions" type="TextEdit" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer2" unique_id=2049204245 node_paths=PackedStringArray("robot")]
 custom_minimum_size = Vector2(200, 220)
 layout_mode = 2
 script = ExtResource("7_272bh")
 robot = NodePath("../../../../../Maze area/Maze/Robot")
 
-[node name="HBoxContainer3" type="HBoxContainer" parent="HBoxContainer/Control area/VBoxContainer" unique_id=1628476604]
+[node name="HBoxContainer3" type="HBoxContainer" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer" unique_id=1628476604]
 layout_mode = 2
 alignment = 1
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer3" unique_id=1197631264]
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer3" unique_id=1197631264]
 layout_mode = 2
 
-[node name="Perform" type="Button" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer3/VBoxContainer" unique_id=868605551]
+[node name="Perform" type="Button" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer3/VBoxContainer" unique_id=868605551]
 custom_minimum_size = Vector2(100, 50)
 layout_mode = 2
-text = "Perform"
+text = "Vykonaj"
 
-[node name="Restart" type="Button" parent="HBoxContainer/Control area/VBoxContainer/HBoxContainer3/VBoxContainer" unique_id=565232165]
+[node name="Restart" type="Button" parent="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer3/VBoxContainer" unique_id=565232165]
 custom_minimum_size = Vector2(100, 50)
 layout_mode = 2
-text = "Restart"
+text = "Skús znova"
 
-[connection signal="resized" from="HBoxContainer/Maze area" to="HBoxContainer/Maze area/Maze" method="_on_maze_resized"]
-[connection signal="resized" from="HBoxContainer/Maze area" to="HBoxContainer/Maze area/Maze/Robot" method="_on_maze_area_resized"]
-[connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer/Forward" to="HBoxContainer/Maze area/Maze/Robot" method="_move_forward"]
-[connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer/Forward" to="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer/Performed Instructions" method="_on_forward_pressed"]
-[connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2/Left" to="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer/Performed Instructions" method="_on_left_pressed"]
-[connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2/Left" to="HBoxContainer/Maze area/Maze/Robot" method="_rotate" binds= [-90.0]]
-[connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2/Right" to="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer/Performed Instructions" method="_on_right_pressed"]
-[connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2/Right" to="HBoxContainer/Maze area/Maze/Robot" method="_rotate" binds= [90.0]]
-[connection signal="execute_command" from="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer2/Make Instructions" to="HBoxContainer/Maze area/Maze/Robot" method="execute_command"]
-[connection signal="pressed" from="HBoxContainer/Control area/VBoxContainer/HBoxContainer3/VBoxContainer/Perform" to="HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer2/Make Instructions" method="_on_perform_pressed"]
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=647011212]
+layer = 2
+visible = false
+script = ExtResource("8_5vw27")
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer2" unique_id=699288153]
+modulate = Color(0.24894, 0.27, 0.1728, 0.3137255)
+offset_right = 1183.0
+offset_bottom = 694.0
+
+[node name="CenterContainer" type="CenterContainer" parent="CanvasLayer2" unique_id=1785063124]
+offset_top = -1.0
+offset_right = 1152.0
+offset_bottom = 647.0
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer2/CenterContainer" unique_id=1586446536]
+custom_minimum_size = Vector2(300, 200)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_kw0ma")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer2/CenterContainer/PanelContainer" unique_id=2053248759]
+layout_mode = 2
+offset_transform_enabled = true
+
+[node name="Label" type="Label" parent="CanvasLayer2/CenterContainer/PanelContainer/VBoxContainer" unique_id=1765320510]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+text = "Vyhral si!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="CanvasLayer2/CenterContainer/PanelContainer/VBoxContainer" unique_id=1076438236]
+custom_minimum_size = Vector2(0, 39.17)
+layout_mode = 2
+text = "Skús ešte raz"
+
+[connection signal="resized" from="CanvasLayer/HBoxContainer/Maze area" to="CanvasLayer/HBoxContainer/Maze area/Maze" method="_on_maze_resized"]
+[connection signal="resized" from="CanvasLayer/HBoxContainer/Maze area" to="CanvasLayer/HBoxContainer/Maze area/Maze/Robot" method="_on_maze_area_resized"]
+[connection signal="victory" from="CanvasLayer/HBoxContainer/Maze area/Maze/Robot" to="CanvasLayer2" method="win"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer/Forward" to="CanvasLayer/HBoxContainer/Maze area/Maze/Robot" method="_move_forward"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer/Forward" to="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer/Performed Instructions" method="_on_forward_pressed"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2/Left" to="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer/Performed Instructions" method="_on_left_pressed"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2/Left" to="CanvasLayer/HBoxContainer/Maze area/Maze/Robot" method="_rotate" binds= [-90.0]]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2/Right" to="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer/Performed Instructions" method="_on_right_pressed"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/Control area/VBoxContainer/VBoxContainer/HBoxContainer2/Right" to="CanvasLayer/HBoxContainer/Maze area/Maze/Robot" method="_rotate" binds= [90.0]]
+[connection signal="execute_command" from="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer2/Make Instructions" to="CanvasLayer/HBoxContainer/Maze area/Maze/Robot" method="execute_command"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer3/VBoxContainer/Perform" to="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer/VBoxContainer2/Make Instructions" method="_on_perform_pressed"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer3/VBoxContainer/Restart" to="CanvasLayer/HBoxContainer/Maze area/Maze/Robot" method="restart"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer3/VBoxContainer/Restart" to="CanvasLayer/HBoxContainer/Maze area/Maze/Flag" method="reset"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/Control area/VBoxContainer/HBoxContainer3/VBoxContainer/Restart" to="CanvasLayer2" method="restart"]
+[connection signal="pressed" from="CanvasLayer2/CenterContainer/PanelContainer/VBoxContainer/Button" to="CanvasLayer/HBoxContainer/Maze area/Maze/Robot" method="restart"]
+[connection signal="pressed" from="CanvasLayer2/CenterContainer/PanelContainer/VBoxContainer/Button" to="CanvasLayer/HBoxContainer/Maze area/Maze/Flag" method="reset"]
+[connection signal="pressed" from="CanvasLayer2/CenterContainer/PanelContainer/VBoxContainer/Button" to="CanvasLayer2" method="restart"]

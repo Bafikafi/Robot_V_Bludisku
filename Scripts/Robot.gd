@@ -6,10 +6,13 @@ class_name Robot
 var cell: Vector2i
 var CELL_SIZE:int = 0
 var target_position:Vector2 = Vector2(cell.x * CELL_SIZE + CELL_SIZE / 2, cell.y * CELL_SIZE + CELL_SIZE / 2)
-var forward_vector: Vector2i = Vector2i(0, -1)
+var forward_vector: Vector2i = Vector2i.DOWN
 @export var flag: Flag
 
 @export var speed:float = 200
+
+signal victory
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	cell= start_cell
@@ -21,10 +24,13 @@ func _process(delta: float) -> void:
 	position = position.move_toward(target_position, speed * delta)
 	if (cell == flag.cell):
 		flag.disable()
+		emit_signal("victory")
 
 func _move_forward() -> void:
 	var maze:Maze = get_parent()
 	var new_cell = cell + forward_vector
+	if (new_cell.x < 0 or new_cell.y < 0):
+		return
 	if (maze.has_wall(cell, new_cell) or maze.has_wall(new_cell, cell)):
 			return
 	target_position += Vector2(forward_vector) * CELL_SIZE
@@ -39,6 +45,8 @@ func _rotate(angle: float) -> void:
 func restart() -> void:
 	cell = start_cell
 	_change_pos()
+	forward_vector = Vector2i.DOWN
+	rotation_degrees = 0
 
 func _on_maze_area_resized() -> void:
 	CELL_SIZE = get_parent().CELLSIZE

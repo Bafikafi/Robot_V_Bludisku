@@ -20,7 +20,9 @@ func _process(delta: float) -> void:
 func disable() -> void:
 	var sprite: Sprite2D = get_child(0)
 	sprite.visible = false
-	
+
+
+
 func reset() -> void:
 	var sprite: Sprite2D = get_child(0)
 	sprite.visible = true
